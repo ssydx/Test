@@ -1,5 +1,5 @@
 name: var and srt
-on: push
+on: workflow_dispatch
 jobs:
   useRepVar:
     runs-on: ubuntu-latest

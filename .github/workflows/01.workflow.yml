@@ -1,6 +1,6 @@
 name: workflow
 run-name: Deploy by @${{ github.actor }}
-on: push
+on: workflow_dispatch
 jobs:
   test:
     runs-on: ubuntu-latest
