@@ -1,0 +1,10 @@
+name: on schedule
+on: 
+  schedule:
+    - cron: 35,40 * * * *
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: schedule
+        run: echo "Hello world"
