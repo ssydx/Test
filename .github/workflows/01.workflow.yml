@@ -1,0 +1,9 @@
+name: workflow
+run-name: Deploy to ${{ inputs.deploy_target }} by @${{ github.actor }}
+on: push
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: test
+        run: echo "Hello world!"
