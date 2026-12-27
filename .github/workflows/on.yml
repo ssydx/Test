@@ -44,6 +44,6 @@ jobs:
       - name: hobby
         run: echo "${{ inputs.hobby }}"
       - name: env
-        run: echo "${{ inputs.env }} ${{ vars.ENV_VAR }} ${{ vars.ENV_SRT }}"
+        run: echo "${{ inputs.env }} ${{ vars.ENV_VAR }} ${{ secrets.ENV_SRT }}"
       - name: other
         run: echo "${{ inputs.other }}"
