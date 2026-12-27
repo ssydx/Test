@@ -1,7 +1,7 @@
 name: on schedule
 on: 
   schedule:
-    - cron: 45,50 * * * *
+    - cron: '48 * * * *'
       timezone: "Asia/Shanghai"
 jobs:
   test:
