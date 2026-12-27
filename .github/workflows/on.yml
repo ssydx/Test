@@ -1,5 +1,29 @@
 name: Manual Run
-on: workflow_dispatch
+on: 
+  workflow_dispatch:
+    inputs:
+      name:
+        description: This is name
+        type: string
+        required: true
+        default: ssydx
+      age:
+        description: This is age
+        type: number
+        required: false
+        default: 26
+      gender:
+        description: This is gender
+        type: boolean
+        default: true
+      hobby:
+        description: This is hobby
+        type: choice
+        default: music
+        options:
+        - music
+        - movie
+        - novel
 
 jobs:
   hello:
