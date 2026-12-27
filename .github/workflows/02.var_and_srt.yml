@@ -1,0 +1,41 @@
+name: var and srt
+on: push
+jobs:
+  useRepVar:
+    runs-on: ubuntu-latest
+    steps:
+      - name: direct
+        run: echo "${{ vars.REP_VAR }}"
+      - name: indirect
+        env:
+          REPO: ${{ vars.REP_VAR }}
+        run: echo "$REPO"
+  useRepSrt:
+    runs-on: ubuntu-latest
+    steps:
+      - name: direct
+        run: echo "${{ secrets.REP_SRT }}"
+      - name: indirect
+        env:
+          REPO: ${{ secrets.REP_SRT }}
+        run: echo "$REPO"
+  useEnvVar:
+    environment: dev
+    runs-on: ubuntu-latest
+    steps:
+      - name: direct
+        run: echo "${{ vars.ENV_VAR }}"
+      - name: indirect
+        env:
+          ENV: ${{ vars.ENV_VAR }}
+        run: echo "$ENV"
+  useEnvSrt:
+    environment: dev
+    runs-on: ubuntu-latest
+    steps:
+      - name: direct
+        run: echo "${{ secrets.ENV_SRT }}"
+      - name: indirect
+        env:
+          ENV: ${{ secrets.ENV_SRT }}
+        run: echo "$ENV"
