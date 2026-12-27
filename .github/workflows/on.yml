@@ -24,8 +24,9 @@ on:
         - music
         - movie
         - novel
-      input:
-        description: xxx
+      env:
+        description: This is env
+        type: environment
 
 jobs:
   hello:
