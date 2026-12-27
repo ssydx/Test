@@ -1,4 +1,4 @@
-name: Manual Run
+name: Manual
 on: 
   workflow_dispatch:
     inputs:
@@ -27,9 +27,23 @@ on:
       env:
         description: This is env
         type: environment
+      other:
+        description: This is other
 
 jobs:
-  hello:
+  test:
     runs-on: ubuntu-latest
+    environment: ${{ inputs.env }}
     steps:
-      - run: echo "手动触发成功"
+      - name: name
+        run: echo "${{ inputs.name }}"
+      - name: age
+        run: echo "${{ inputs.age }}"
+      - name: gender
+        run: echo "${{ inputs.gender }}"
+      - name: hobby
+        run: echo "${{ inputs.hobby }}"
+      - name: env
+        run: echo "${{ inputs.env }} ${{ vars.ENV_VAR }} ${{ vars.ENV_SRT }}"
+      - name: other
+        run: echo "${{ inputs.other }}"
