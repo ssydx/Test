@@ -1,8 +1,7 @@
 name: on schedule
-on: 
+on:
   schedule:
-    - cron: '48 * * * *'
-      timezone: "Asia/Shanghai"
+    - cron: '55 * * * *'
 jobs:
   test:
     runs-on: ubuntu-latest
