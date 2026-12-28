@@ -5,3 +5,5 @@ jobs:
     steps:
       - name: test
         run: echo "Hello world!"
+      - name: print env
+        run: env
